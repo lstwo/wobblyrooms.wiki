@@ -22,4 +22,4 @@ Use with no parameters to just output if jumpscares are enabled or not.
 ## Parameters
 <bool> EnableJumpscares: Whether you want jumpscares or not
 
-! = required parameter
+_**! = required parameter**_
