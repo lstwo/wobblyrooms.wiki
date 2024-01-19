@@ -6,7 +6,7 @@ The mod uses the InGameDebugConsole.dll library from the game to add fully funct
 Allows you to change the level you are currently in.
 
 ## Parameters
-!<int> LevelNumber: The index of the level you want to change to (level number)
+! int LevelNumber: The index of the level you want to change to (level number)
 
 # backrooms.newSeed
 
@@ -20,6 +20,6 @@ Allows you to change whether or not you want jumpscares.
 Use with no parameters to just output if jumpscares are enabled or not.
 
 ## Parameters
-<bool> EnableJumpscares: Whether you want jumpscares or not
+bool EnableJumpscares: Whether you want jumpscares or not
 
 _**! = required parameter**_
