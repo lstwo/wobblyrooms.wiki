@@ -2,7 +2,7 @@ Level 5 is a giant abandoned hotel from the 1930s. Most of the furniture has bee
 
 ## Map
 
-In the Map you will weirdly structured hallways and areas with some furniture left. You may also come across bedrooms.
+In the Map you will find weirdly structured hallways and areas with some furniture left. You may also come across bedrooms.
 
 ![image](https://github.com/lstwo/wobblyrooms/assets/92387799/f7a11865-fcd8-4298-b3de-951c8a2cf714)
 
