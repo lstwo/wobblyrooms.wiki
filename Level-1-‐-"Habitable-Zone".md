@@ -1,3 +1,6 @@
+> [!NOTE]
+> This level is completely safe and contains no entities!
+
 Level 1 is a large empty Warehouse with concrete walls, floors, ceiling and metal pipes.
 This level, again, is completely safe and has no known entites.
 
