@@ -1,3 +1,6 @@
+> [!NOTE]
+> This level is completely safe and contains no entities!
+
 Level 4 is the 5th Level of the Backrooms. It is an office that has been mostly emptied and is completely safe.
 
 ## Map
