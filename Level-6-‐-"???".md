@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This level is very unsafe and contains a lot of entities!
+
 Level 6 is unexplored and has very little known about it.
 
 ## Map
