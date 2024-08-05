@@ -1,3 +1,6 @@
+> [!WARNING]
+> Console commands **will _not_** be supported with the next update in favor of the **main menu** and **F9 regeneration shortcut**!
+
 The mod uses the InGameDebugConsole.dll library from the game to add fully functional Commands to the Console. These can be used for a variety of things.
 
 # backrooms.changeLevel
