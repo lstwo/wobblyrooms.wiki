@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This level is very unsafe and contains a lot of entities!
+
 Level 3 is the 4th level of the Backrooms. It is one of the first few levels that wanderers usually encounter.
 
 ## Map
