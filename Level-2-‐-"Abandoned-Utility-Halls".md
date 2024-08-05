@@ -1,3 +1,6 @@
+> [!WARNING]
+> This level is contains entities!
+
 Level 2 was once regarded to be one of the main levels of the backrooms.
 This level, while having a low entity count, is very unsafe and should be exited as fast as possible.
 
