@@ -1,3 +1,6 @@
+> [!NOTE]
+> This level is completely safe and contains no entities!
+
 Level 5 is a giant abandoned hotel from the 1930s. Most of the furniture has been removed but some has still been left forever.
 
 ## Map
