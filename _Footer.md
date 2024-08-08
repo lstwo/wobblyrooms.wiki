@@ -1,7 +1,7 @@
 # Credits
 
-lstwo - Creator <br>
-404 - Co-Creator
+**lstwo** - Creator <br>
+**404** - Co-Creator
 
 # Links
 
