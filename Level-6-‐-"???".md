@@ -15,4 +15,4 @@ The only entity known about is one similar to the one in [Level 2](https://githu
 
 ## Exits
 
-You may find a strange area you can interact with. Pressing F exits the level to level 0 (because no other levels exist after it yet)
+You may find a strange area you can interact with. Pressing F exits the level to level 7
