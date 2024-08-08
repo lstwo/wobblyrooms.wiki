@@ -1,9 +1,7 @@
-## Credits
+# Credits
 
-lstwo - Creator <br>
-404 - Co-Creator
-
-***
+> lstwo - Creator <br>
+> 404 - Co-Creator
 
 [<img src="https://github.com/user-attachments/assets/681a8b5a-c3bf-4ebf-9086-b2f5469d696f" width="14"> Get the mod from the Steam Workshop!](https://steamcommunity.com/sharedfiles/filedetails/?id=2969796824)
 
