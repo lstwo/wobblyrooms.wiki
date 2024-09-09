@@ -23,4 +23,4 @@ No entities are known to exist within the level.
 
 ## Exits
 
-Walk acrosss and extended hallway to find the door leading to level 2
+Walk across an extended hallway to find the door leading to level 2
