@@ -1,9 +1,14 @@
 As the mod is not getting a lot of updates, i thought i would make a doc page on how you can make your own levels that might even make it into the base mod.
 
-Though i would not recommend doing this without experience with unity and coding in C#.
-I would recommend to view my code while doing it to see how you do it, even if it is terrible.
+# 1. How to Contribute
 
-# 1. Forking the Repo
+> [!NOTE]
+> If you want a higher chance of your level to be implemented you should orientate it around [my map](https://docs.google.com/drawings/d/1vRQNlYqgyjRRzYt_Hpcydq1Q4GnssEjrsyT9kQ6mAnU/edit)
+> 
+> This does not apply for sub-levels or side levels that don't interfere with the main path to the front rooms
+
+I would NOT recommend doing this without experience with unity and coding in C#.
+I would recommend to view my code while doing it to see how you do it, even if it is terrible.
 
 If you want your level to be included in the base mod you would have to create a fork on github so you can create a pull request for me to add it. If you don't want this you can just download the project and use it as that.
 
@@ -84,3 +89,6 @@ It has four methods, which each return `IEnumerators` (except for `EndGen`):
   - Called before a new level gets loaded
   - Only one which isnt a coroutine
 
+This should be all for the scene.
+
+#
