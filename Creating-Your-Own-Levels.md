@@ -35,7 +35,7 @@ You can use premade ones, create your own versions of premade ones, or create it
 
 > [!NOTE]
 > If there is a chance of soft locks with your manager (`MainGenerationManager`, or your custom one) you should add a UI Canvas to your scene
-> and add as
+> and add as child the `The Text` prefab (ignore the name)
 
 ### 2.2.1 Premade Managers
 
