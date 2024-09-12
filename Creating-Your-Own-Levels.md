@@ -116,3 +116,5 @@ Under `MainMenuCanvas > Panel (1) > Game Settings` you can find the `AssignLists
 # 4. Finished
 
 Now that you got all this you should be done!
+
+Once you're done you can test it and create a pull request once you are happy with it and i might accept it.
