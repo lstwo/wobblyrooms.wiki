@@ -3,7 +3,7 @@ As the mod is not getting a lot of updates, i thought i would make a doc page on
 # 1. How to Contribute
 
 > [!NOTE]
-> If you want a higher chance of your level to be implemented you should orientate it around [my map](https://docs.google.com/drawings/d/1vRQNlYqgyjRRzYt_Hpcydq1Q4GnssEjrsyT9kQ6mAnU/edit)
+> If you want a higher chance of your level to be implemented you should orientate it around [my map](https://docs.google.com/drawings/d/1vRQNlYqgyjRRzYt_Hpcydq1Q4GnssEjrsyT9kQ6mAnU/edit) and the backrooms wikidot
 > 
 > This does not apply for sub-levels or side levels that don't interfere with the main path to the front rooms
 
@@ -91,4 +91,28 @@ It has four methods, which each return `IEnumerators` (except for `EndGen`):
 
 This should be all for the scene.
 
-#
+# 3. Implementing the level
+
+Now that you have a level you can implement it by adding it to exits in the other levels and adding exits to your level.
+
+## 3.1 Exits
+
+Exits use the following components:
+
+- `LevelSwitcher`
+  - Allows the player to interact with it to switch levels
+- `LevelSwitcherTrigger`
+  - Teleports the player to the specified level on trigger entered
+
+## 3.2 Main Menu
+
+You can add it to the main menu for it to work with the save system.
+
+> [!IMPORTANT]
+> Only modify the prefab NOT the scene!
+
+Under `MainMenuCanvas > Panel (1) > Game Settings` you can find the `AssignLists` component where you can add your level number and a sprite for the icon (optional)
+
+# 4. Finished
+
+Now that you got all this you should be done!
