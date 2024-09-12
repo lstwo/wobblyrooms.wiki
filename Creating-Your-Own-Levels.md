@@ -8,7 +8,7 @@ As the mod is not getting a lot of updates, i thought i would make a doc page on
 > Sub-levels or side levels that don't interfere with the main path to the front rooms are also fine even if they do not appear on the map.
 
 I would NOT recommend doing this without experience with unity and coding in C#.
-I would recommend to view my code while doing it to see how you do it, even if it is terrible.
+I would recommend to view my code while doing it to see how I do it, even if it is terrible.
 
 If you want your level to be included in the base mod you would have to create a fork on github so you can create a pull request for me to add it. If you don't want this you can just download the project and use it as that.
 
