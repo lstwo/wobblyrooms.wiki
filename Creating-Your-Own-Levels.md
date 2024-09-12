@@ -5,7 +5,7 @@ As the mod is not getting a lot of updates, i thought i would make a doc page on
 > [!NOTE]
 > If you want a higher chance of your level to be implemented you should orientate it around [my map](https://docs.google.com/drawings/d/1vRQNlYqgyjRRzYt_Hpcydq1Q4GnssEjrsyT9kQ6mAnU/edit) and the backrooms wikidot
 > 
-> This does not apply for sub-levels or side levels that don't interfere with the main path to the front rooms
+> Sub-levels or side levels that don't interfere with the main path to the front rooms are also fine even if they do not appear on the map.
 
 I would NOT recommend doing this without experience with unity and coding in C#.
 I would recommend to view my code while doing it to see how you do it, even if it is terrible.
