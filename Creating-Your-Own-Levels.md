@@ -58,7 +58,7 @@ Another manager is the [`HallwayGenManager`](https://github.com/lstwo/wobblyroom
 
 ### 2.2.2 Custom Managers
 
-If they don't fit your needs you can make your own by extending the [`BaseGenereationManager`](https://github.com/lstwo/wobblyrooms/blob/main/Assets/Backrooms%20Mod/Scripts/BaseGenerationManager.cs) class.
+If they don't fit your needs you can make your own by extending the [`BaseGenerationManager`](https://github.com/lstwo/wobblyrooms/blob/main/Assets/Backrooms%20Mod/Scripts/BaseGenerationManager.cs) class.
 
 > [!IMPORTANT]
 > To make sure all players have the same map, **ALWAYS** follow the following rules:
