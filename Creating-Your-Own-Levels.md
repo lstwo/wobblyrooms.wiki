@@ -1,3 +1,7 @@
+> [!NOTE]
+> If you find an issue with this page, or have a question about it, create an issue on this github repo with the appropriate label
+> and a specific and understandable explanation so i can fix / answer it quickly.
+
 As the mod is not getting a lot of updates, i thought i would make a doc page on how you can make your own levels that might even make it into the base mod.
 
 # 1. How to Contribute
